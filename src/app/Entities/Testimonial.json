@@ -1,0 +1,33 @@
+{
+  "name": "Testimonial",
+  "type": "object",
+  "properties": {
+    "client_name": {
+      "type": "string",
+      "description": "Name of the client or colleague"
+    },
+    "company": {
+      "type": "string",
+      "description": "Company or organization"
+    },
+    "position": {
+      "type": "string",
+      "description": "Job title or position"
+    },
+    "testimonial": {
+      "type": "string",
+      "description": "The testimonial text"
+    },
+    "rating": {
+      "type": "number",
+      "minimum": 1,
+      "maximum": 5,
+      "description": "Rating out of 5"
+    }
+  },
+  "required": [
+    "client_name",
+    "company",
+    "testimonial"
+  ]
+}

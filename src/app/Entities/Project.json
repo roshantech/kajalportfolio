@@ -1,0 +1,59 @@
+{
+  "name": "Project",
+  "type": "object",
+  "properties": {
+    "client_name": {
+      "type": "string",
+      "description": "Name of the client or brand"
+    },
+    "industry": {
+      "type": "string",
+      "enum": [
+        "Pharma",
+        "Insurance",
+        "Fashion",
+        "E-Commerce",
+        "Imaging Services",
+        "Food & Nutrition",
+        "B2B"
+      ],
+      "description": "Industry category"
+    },
+    "objective": {
+      "type": "string",
+      "description": "Project objective or goal"
+    },
+    "role": {
+      "type": "string",
+      "description": "Kajal's specific role in the project"
+    },
+    "strategies": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "List of strategies implemented"
+    },
+    "results": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Outcomes and measurable results"
+    },
+    "duration": {
+      "type": "string",
+      "description": "Project duration"
+    },
+    "featured": {
+      "type": "boolean",
+      "default": false,
+      "description": "Whether to feature this project prominently"
+    }
+  },
+  "required": [
+    "client_name",
+    "industry",
+    "objective"
+  ]
+}
